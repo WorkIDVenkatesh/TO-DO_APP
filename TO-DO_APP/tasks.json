@@ -1,0 +1,37 @@
+[
+    {
+        "name": "hey",
+        "completed": false
+    },
+    {
+        "name": "WhatsUp",
+        "completed": false
+    },
+    {
+        "name": "dude",
+        "completed": false
+    },
+    {
+        "name": "morning",
+        "completed": false
+    },
+    {
+        "name": "dude",
+        "completed": false
+    },
+    {
+        "name": "hey",
+        "completed": true
+    },
+    {
+        "name": "learn to code",
+        "completed": true,
+        "due_date": "2025-10-22"
+    },
+    {
+        "name": "learn Python",
+        "completed": false,
+        "due_date": "",
+        "priority": "High"
+    }
+]
