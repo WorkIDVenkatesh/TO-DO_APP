@@ -3,7 +3,7 @@ Python To-Do List App
 A simple and robust command-line To-Do list application built with Python. This app allows users to manage their tasks effectively with features for persistent storage, due dates, priorities, and more.
 
 ✨ Features
-
+ 
     Persistent Storage: All tasks are automatically saved to a tasks.json file, so your list is never lost.
 
     Task Management: Easily add, view, edit, and delete tasks from the command line.
